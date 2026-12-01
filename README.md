@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** |A JOHN RYAN | **Reg. No.:** | 26008446|
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** |30-11-2026 | **Batch / Section:** |26ODJ135|
 
 ---
 
@@ -78,7 +78,7 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 ## OBSERVATION TABLE
 
-**Input voltage Vin = ______ V      Frequency f = ______ Hz      Null voltage = ______ V**
+**Input voltage Vin = 10 V      Frequency f = 1000 Hz      Null voltage = 0 V**
 
 ### A. Positive displacement of core
 
